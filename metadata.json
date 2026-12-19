@@ -1,0 +1,6 @@
+{
+  "name": "Afnan Chat",
+  "description": "Real-time messaging, status updates, and voice/video calling app",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
